@@ -1,18 +1,21 @@
-var builder = WebApplication.CreateBuilder(args);
+using Api.Resources;
+using System.Globalization;
 
-// Add services to the container.
+CultureInfo.DefaultThreadCurrentCulture = new CultureInfo("pt-BR");
+CultureInfo.DefaultThreadCurrentUICulture = new CultureInfo("pt-BR");
+Thread.CurrentThread.CurrentCulture = new CultureInfo("pt-BR");
+
+var builder = WebApplication
+  .CreateBuilder(args)
+  .ConfigureEnvironment();
 
 builder.Services.AddControllers();
-// Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
+
 builder.Services.AddOpenApi();
 
 var app = builder.Build();
 
-// Configure the HTTP request pipeline.
-if (app.Environment.IsDevelopment())
-{
-  app.MapOpenApi();
-}
+app.MapOpenApi();
 
 app.UseHttpsRedirection();
 

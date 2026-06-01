@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "AJKuZRpP1pE=",
+  "dgSpecHash": "bgvT2pE2bLg=",
   "success": true,
-  "projectFilePath": "D:\\Trabalho\\Eliyahu\\Business\\Business.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "D:\\Documentos\\Projetos\\Eliyahu\\src\\Backend\\Business\\Business.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\MORERESULTS\\.nuget\\packages\\microsoft.aspnetcore.http.abstractions\\2.3.10\\microsoft.aspnetcore.http.abstractions.2.3.10.nupkg.sha512",
+    "C:\\Users\\MORERESULTS\\.nuget\\packages\\microsoft.aspnetcore.http.features\\2.3.9\\microsoft.aspnetcore.http.features.2.3.9.nupkg.sha512",
+    "C:\\Users\\MORERESULTS\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\10.0.8\\microsoft.extensions.configuration.abstractions.10.0.8.nupkg.sha512",
+    "C:\\Users\\MORERESULTS\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.8\\microsoft.extensions.primitives.10.0.8.nupkg.sha512"
+  ],
   "logs": []
 }

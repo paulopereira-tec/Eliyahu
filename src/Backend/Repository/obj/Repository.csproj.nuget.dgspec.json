@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Trabalho\\Eliyahu\\Repository\\Repository.csproj": {}
+    "D:\\Documentos\\Projetos\\Eliyahu\\src\\Backend\\Repository\\Repository.csproj": {}
   },
   "projects": {
-    "D:\\Trabalho\\Eliyahu\\Domain\\Domain.csproj": {
+    "D:\\Documentos\\Projetos\\Eliyahu\\src\\Backend\\Domain\\Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Trabalho\\Eliyahu\\Domain\\Domain.csproj",
+        "projectUniqueName": "D:\\Documentos\\Projetos\\Eliyahu\\src\\Backend\\Domain\\Domain.csproj",
         "projectName": "Domain",
-        "projectPath": "D:\\Trabalho\\Eliyahu\\Domain\\Domain.csproj",
-        "packagesPath": "C:\\Users\\Paulo\\.nuget\\packages\\",
-        "outputPath": "D:\\Trabalho\\Eliyahu\\Domain\\obj\\",
+        "projectPath": "D:\\Documentos\\Projetos\\Eliyahu\\src\\Backend\\Domain\\Domain.csproj",
+        "packagesPath": "C:\\Users\\MORERESULTS\\.nuget\\packages\\",
+        "outputPath": "D:\\Documentos\\Projetos\\Eliyahu\\src\\Backend\\Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Paulo\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\MORERESULTS\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -345,20 +345,20 @@
         }
       }
     },
-    "D:\\Trabalho\\Eliyahu\\Repository\\Repository.csproj": {
+    "D:\\Documentos\\Projetos\\Eliyahu\\src\\Backend\\Repository\\Repository.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Trabalho\\Eliyahu\\Repository\\Repository.csproj",
+        "projectUniqueName": "D:\\Documentos\\Projetos\\Eliyahu\\src\\Backend\\Repository\\Repository.csproj",
         "projectName": "Repository",
-        "projectPath": "D:\\Trabalho\\Eliyahu\\Repository\\Repository.csproj",
-        "packagesPath": "C:\\Users\\Paulo\\.nuget\\packages\\",
-        "outputPath": "D:\\Trabalho\\Eliyahu\\Repository\\obj\\",
+        "projectPath": "D:\\Documentos\\Projetos\\Eliyahu\\src\\Backend\\Repository\\Repository.csproj",
+        "packagesPath": "C:\\Users\\MORERESULTS\\.nuget\\packages\\",
+        "outputPath": "D:\\Documentos\\Projetos\\Eliyahu\\src\\Backend\\Repository\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Paulo\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\MORERESULTS\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -374,8 +374,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "D:\\Trabalho\\Eliyahu\\Domain\\Domain.csproj": {
-                "projectPath": "D:\\Trabalho\\Eliyahu\\Domain\\Domain.csproj"
+              "D:\\Documentos\\Projetos\\Eliyahu\\src\\Backend\\Domain\\Domain.csproj": {
+                "projectPath": "D:\\Documentos\\Projetos\\Eliyahu\\src\\Backend\\Domain\\Domain.csproj"
               }
             }
           }
